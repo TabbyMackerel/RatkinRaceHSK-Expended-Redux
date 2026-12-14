@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<!-- [PAWN_nameDef] - The short name of the pawn, i.e. its first name. -->
+<!-- [PAWN_pronoun] - he/she 그/그녀	-->
+<!-- [PAWN_possessive] - his/her 그의/그녀의 -->
+<!-- [PAWN_objective] - him/her 그를/그녀를 -->
+
+<!-- 랫킨 공화국 계열 유년기 -->
+
+	<!-- 군대 및 전투 관련(유년기) -->
+	<!-- 사관생도 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Military_Academy_Student_Elite</defName>
+		<title>랫킨 엘리트 사관생도</title>
+		<titleShort>엘리트 사관생도</titleShort>
+		<description>[PAWN_nameDef]은 공화국의 부유한 집안에서 태어남과 동시에 분리독립할때까지 공화정 독립운동에 공로훈장을 받은 [PAWN_objective] 부모님의 혜택 덕분에 사관학교에서 입학하면서 군사학을 배우면서 전술을 교육받고 자랐습니다. 게다가 [PAWN_objective] 뛰어난 언번과 지휘관같은 리더십으로 같은 반 생도들을 이끌었으며, 성적도 항상 상위권이었기 때문에 항상 부모님에게 사랑받으며 자랐습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>4</Shooting>
+			<Melee>3</Melee>
+			<Social>3</Social>
+		</skillGains>
+		<workDisables>
+			<li>Animals</li>
+			<li>ManualDumb</li>
+			<li>PlantWork</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 사관생도(부조리로 망가짐 1) -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Military_Academy_Student_PTSD_one</defName>
+		<title>랫킨 망가진 사관생도</title>
+		<titleShort>엘리트 사관생도</titleShort>
+		<description>[PAWN_nameDef]은 공화국의 사관생도였지만, [PAWN_possessive] 소극적이고 겁이 많은 소심한 태도와 사격 훈련에서 형편없는 사격실력으로 지휘관은 [PAWN_objective] 무섭게 야단치면서 항상 매질로 다스렸습니다. 게다가 같은 생도들도 [PAWN_objective] 무시하는 동시에 괴롭히고 마구 때리는게 일상이었습니다. [PAWN_pronoun]는 지휘관의 매질과 같은 사관생도들의 구타로 생긴 아픈 신체적, 정신적인 상처를 스스로 어설프게 치료하면서 몰래 울었습니다. 그러나 다행스럽게도 고양이가 사관학교에 나타나서 [PAWN_possessive] 몸에 비비면서 다가왔을 때 유일한 친구가 되어줌과 동시에 마음씨 좋은 군의관이 [PAWN_possessive] 대충 치료한 상처를 목격했고, 연고를 발라주면서 붕대를 제대로 감아주는 동시에 [PAWN_nameDef]의 재능이 다른 분야에 있다는 걸 눈치챈 군의관은 자신이 할 수 있는 한, [PAWN_possessive] 보직을 군용목적 동물과 의무병과 관련된 후방으로 배치하는 게 좋다며 상부에 보고했습니다. 이후 [PAWN_pronoun]는 자신과 만난 고양이를 데려가서 돌보는 동시에 군용동물과 의무관에 최적화된 사관학교에 배치되었습니다. 하지만 트라우마는 여전히 간직한 채 말이죠......</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>1</Shooting>
+			<Melee>-2</Melee>
+			<Animals>3</Animals>
+			<Caring>3</Caring>
+			<Social>-3</Social>
+		</skillGains>
+		<workDisables>
+			<li>ManualDumb</li>
+			<li>PlantWork</li>
+		</workDisables>
+		<requiredWorkTags>Violent,Animals</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 생산 및 제조 관련 -->
+	<!-- 경공업 생산공장 견습생 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Light_Industry_Apprentice</defName>
+		<title>랫킨 경공업 생산공장 견습생</title>
+		<titleShort>경공업 견습생</titleShort>
+		<description>[PAWN_nameDef]은 부모님이 경공업과 관련된 산업에 종사했기 때문에 자연스럽게 제조업의 기초 산업이 되는 경공업과 관련된 기술을 익혔습니다. 식품 제조, 의류 생산, 가구 등을 제작하는 견습생으로 기술 학교에서 공부하는 동시에 경공업 생산 공장에서 보조 담당 역할도 하였습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>-2</Shooting>
+			<Melee>-2</Melee>
+			<Construction>-3</Construction>
+			<Plants>1</Plants>
+            <Crafting>2</Crafting>
+			<Cooking>2</Cooking>
+		</skillGains>
+		<workDisables>
+			<li>Intellectual</li>
+			<li>Mining</li>
+			<li>Artistic</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 연구 및 사교 관련 -->
+	<!-- 엘리트 학생 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_EliteStudent</defName>
+		<title>랫킨 엘리트 학생</title>
+		<titleShort>엘리트 학생</titleShort>
+		<description>[PAWN_nameDef]은 분리독립한 공화국에서 교육을 받으면서 상위권의 성적을 받은 학생이었습니다. [PAWN_pronoun]는 학교에서 자유가 얼마나 중요한지를 배우는 동시에, 지도자의 역량이 얼마나 중요한지를 깨달으면서 폭력 없이 말이 통하는 상대와 타협하는 방법 등을 배우면서, 과학기술이 얼마나 중요한 지 깨달았습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Social>3</Social>
+			<Intellectual>4</Intellectual>
+		</skillGains>
+		<workDisables>
+			<li>Hunting</li>
+			<li>Shooting</li>
+			<li>ManualDumb</li>
+			<li>Violent</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 농축산 관련 -->
+
+	<!-- 제작 관련 -->
+
+	<!-- 예술 관련 -->
+
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_ArtistProdigy</defName>
+		<title>예술 유망주</title>
+		<titleShort>예술 영재</titleShort>
+		<description>[PAWN_nameDef]는 세밀하고 섬세한 묘사가 담긴 그림을 그리면서, 여러가지 아름다운 공예품을 만들면서 자신이 만든 예술적 가치가 있는 물품들이 사람들이 관심을 가지도록 대화를 통해서 사람들에게 자신의 작품들의 가치가 있는 것을 설득하는 동시에 판매를 하여 용돈도 벌었습니다. 하지만 이후에 생성형 작품을 만드는 인공지능 기술이 발달하면서, [PAWN_possessive] 예술적 가치가 물거품이 되어가기 시작하자, [PAWN_pronoun]는 AI에 반대하는 신념을 가지는 동시에, 자기 스스로 할 수 있는 자신의 개성넘치는 스타일이 담긴 작품들이 진정한 예술적 가치와 아름다움을 것을 풍자하는 그림을 그려서 널리 알렸습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>-2</Shooting>
+			<Melee>-3</Melee>
+            <Social>3</Social>
+			<Artistic>4</Artistic>
+		</skillGains>
+		<workDisables>
+			<li>Caring</li>
+			<li>Animals</li>
+			<li>Intellectual</li>
+			<li>Mining</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 그 외 기타 혼합 백스토리들 -->
+	<!-- 말썽쟁이 학생 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_DelinquentStudent</defName>
+		<title>말썽쟁이 학생</title>
+		<titleShort>문제아</titleShort>
+		<description>[PAWN_nameDef]은 공화국의 학교에서 문제만 일으키는 말썽쟁이이자, 구제불능 그 자체였습니다. 또래들을 괴롭히는 동시에 선생님들에게 삿대질을 하면서 짓궃은 장난을 치는 게 일상이었으며, 교사들이 [PAWN_objective] 야단을 치고 혼을 내도 [PAWN_pronoun]는 한 귀로 흘러듣고 계속 문제행동을 일삼다가, 결국에는 실수로 선생님을 밀친 사건으로 인해서 자신은 오해로 인해서 사과하며 오해라고 주장했지만, 그동안의 업보 때문에 학교 측에서는 [PAWN_objective] 청소년 교정시설로 보내졌고, 반성하는 시간과 함께 눈물을 흘리면서 자신이 늘 혼자 지내는게 힘들고 외로움으로 인해 그런 행동을 하였다고 고백했습니다. 이후 [PAWN_objective] 위한 상담과 심리치료를 병행해서 정신적인 문제를 치료하는 동시에, 사회성을 기르는 교육을 중심으로 다른 사람과 대화하는 법을 배우면서, 텃밭에서 농사를 하며 수확한 밀과 농작물로 제빵과 요리를 하는 교육을 받았습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>-3</Shooting>
+			<Melee>1</Melee>
+            <Social>2</Social>
+			<Cooking>2</Cooking>
+			<Plants>2</Plants>
+		</skillGains>
+		<workDisables>
+			<li>Caring</li>
+			<li>Animals</li>
+			<li>Intellectual</li>
+			<li>Artistic</li>
+			<li>Mining</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 빈곤층 자식 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_PoorPeasantChild</defName>
+		<title>랫킨 빈곤층 농부 아이</title>
+		<titleShort>빈민 농민 아이</titleShort>
+		<description>[PAWN_nameDef]는 빈곤층에서 자라난 공화국 출신 농부 랫킨입니다. 중공업이 발달한 공화국의 특성상, 농업의 기계화로 인해서 소수의 땅으로 경작하는 어려운 환경 속에서 자라난 [PAWN_pronoun]는 그나마 지원되는 복지 제도로 입에 풀칠을 할 수 있었으며, 교육을 받았지만 가난으로 인하여 중퇴하였고, 부모님을 도와 농사, 가축 돌보기, 장사 등의 여러가지 부업을 해야만 했습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Social>1</Social>
+			<Melee>2</Melee>
+			<Animaks>2</Animals>
+            <Plants>2</Plants>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Artistic</li>
+			<li>Caring</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 가정폭력 피해자-->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Victim_Of_Domestic_Violence</defName>
+		<title>랫킨 가정폭력 피해자</title>
+		<titleShort>가정폭력 피해자</titleShort>
+		<description>[PAWN_nameDef]은 어린 시절 행복했던 기억이 없었습니다. [PAWN_possessive] 부모님이 말다툼하고 싸우는 걸 말리면서 각종 심리적인 상처를 안고 살았으며, 자신이 잘못된 시간과 장소에 태어났다고 느끼면서 부모님과 사회에 대한 원망과 증오, 자기혐오에 찌들면서 사회불만과 동시에 극단주의에 빠져들기 시작했습니다. [PAWN_pronoun]는 결국 이런 삶을 끝내려고 공화국에서 진행하는 재사회화 부대 실험인 "정화된 부대"에 자발적으로 참여하기로 결정했습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Childhood</slot>
+		<skillGains>
+            <Shooting>3</Shooting>
+			<Melee>3</Melee>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Artistic</li>
+			<li>Animals</li>
+			<li>PlantWork</li>
+		</workDisables>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military_Special</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+<!-- 랫킨 공화국 성년기 -->
+	
+	<!-- 군대 및 전투 관련 -->
+	<!-- 징집병 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Conscript</defName>
+		<title>랫킨 징집병</title>
+		<titleShort>징집병</titleShort>
+		<description>[PAWN_nameDef]는 공화국에서 의무적으로 복무를 해야 하기 때문에 징병되었으며, 군대에서 사격 훈련, 수류탄 투척 훈련, 근접전, 진지 공사, 부상병 응급처치 등의 기초적인 군사 훈련을 받았습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>3</Shooting>
+			<Melee>3</Melee>
+			<Mining>1</Mining>
+			<Construction>2</Construction>
+            <Caring>1</Caring>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Artistic</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 저격수 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Sniper</defName>
+		<title>랫킨 공화국 저격수</title>
+		<titleShort>저격수</titleShort>
+		<description>[PAWN_nameDef]는 공화국에서 의무복무를 하는 제도로 인해서 징병되었지만, 뛰어난 사격 실력 덕분에 저격수 보직으로 재배정되었습니다. [PAWN_possessive] 역할은 주로 저격소총으로 기관총으로 제압사격을 하는 중화기병, 곡사포나 박격포로 아군을 위협하는 포병 등의 위험한 적을 먼저 처리하거나 중요 인물을 사살하는 임무였으며, [PAWN_pronoun]는 적의 머리에 구멍을 내거나 급소를 노려서 끝장내는 실력이 명사수였습니다. 가끔은 부상당해서 생명의 위협을 느꼈지만, 그동안 배운 위장술과 응급처치로 자신의 흔적을 없에는 동시에 치료했습니다. 가끔씩은 적의 거점에 몰래 잠입해서 몰래 적에게 다가가서 빠르게 근접무기로 목을 그어서 즉사시키는 등 공화국군에서 없어서는 안 될 타고난 인재입니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>5</Shooting>
+			<Melee>3</Melee>
+            <Caring>3</Caring>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Plants</li>
+			<li>Cooking</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 포병 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Artillary</defName>
+		<title>랫킨 공화국 포병</title>
+		<titleShort>포병</titleShort>
+		<description>[PAWN_nameDef]는 공화국의 의무복무로 인하여 신병 훈련소에서 기초교육을 받고 포병으로 배치되었습니다. [PAWN_possessive]의 보직은 견인포를 배치한 다음에 포탄을 발사하는 너무나도 지치면서도 신중한 선택을 해야하는 지옥같은 역할을 해야하는 "포병"입니다. [PAWN_pronoun]는 포병 지원 요청이 올때의 소원은 되도록이면 가벼운 박격포탄을 옮기면서 발사하는 임무에 투입되는 것이었지만, 불행하게도 곡사포나 자주포처럼 파괴력이 엄청나면서 그만큼 넓은 피해 반경을 가진 무거운 포탄을 낑낑대면서 발사하는 임무에 투입되는게 더 많았기 때문에 점점 피로에 찌들고 스트레스에 시달렸습니다..... 게다가 방향과 각도를 계산하는 것도 머리가 어지러울 정도로 싫증을 느끼면서, 후임들에게 화풀이로 갈구곤 했습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>5</Shooting>
+			<Melee>1</Melee>
+            <Intellectual>2</Intellectual>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Plants</li>
+			<li>Cooking</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 의무병 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_Medic</defName>
+		<title>랫킨 공화국 의무병</title>
+		<titleShort>의무병</titleShort>
+		<description>[PAWN_nameDef]는 공화국군의 부상당한 랫킨 병사들을 치료하고 수술하는 장병 한명이라도 살려야 하는 아주 중요한 직책을 맡고 있습니다. 전투 중 부상당하면서 이송되어 비명지르거나 울부짖는 전우들을 보면서 부상당한 부위를 치료하고 부상자들을 진정시키는 일을 계속할수록 점점 [PAWN_possessive] 내면은 환청처럼 잊혀지지 않는 악몽처럼 괴롭히면서 정신적으로 괴롭혔습니다. 이후에 [PAWN_pronoun]는 트라우마를 극복하려고 심리학과 관련된 서적들을 시간이 있을 때 읽었습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>2</Shooting>
+			<Melee>2</Melee>
+			<Caring>4</Caring>
+			<Social>2</Social>
+            <Intellectual>2</Intellectual>
+		</skillGains>
+		<workDisables>
+			<li>ManualDumb</li>
+			<li>Plants</li>
+			<li>Cooking</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 고문관 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_ClumsySoldier</defName>
+		<title>랫킨 공화국 고문관</title>
+		<titleShort>고문관</titleShort>
+		<description>[PAWN_nameDef]는 공화국군에서 징병되어 군대 생활에 적응하려고 하지만 [PAWN_possessive]의 부족한 사회성으로 인한 소통의 어려움과 함께 의도치 않은 민폐와 실수를 저지르는 행동으로 전우들에게 민폐를 끼치는 짐덩어리 취급이었습니다. 결국 [PAWN_pronoun]는 공화국군에서 없는 병사 취급을 받는 것이 일상이었으며, 되도록이면 작업에서 위험한 일을 맡는 보직에서 열외되었습니다. 하지만 단순하고 반복적인 작업들은 에이스급 인재라서 잡초를 제거하거나 삽을 파는 일, 진지공사 등의 육체노동과 관련된 작업을 할 때는 간부들의 보물과도 같습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>1</Shooting>
+			<Melee>3</Melee>
+			<Construction>3</Construction>
+			<mining>2</mining>
+			<plants>1</plants>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+			<li>Intellectual</li>
+			<li>Crafting</li>
+			<li>Social</li>
+		</workDisables>
+		<requiredWorkTags>Violent,ManualDumb</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 조리병 -->
+	<AlienRace.AlienBackstoryDef ParentName="BaseRatkinBackStory" Name="BaseRatkinBackStoryExpended">
+		<defName>RatkinEX_Republic_ArmyCook</defName>
+		<title>랫킨 공화국 조리병</title>
+		<titleShort>조리병</titleShort>
+		<description>[PAWN_nameDef]는 공화국의 조리병으로 항상 전우들과 군대의 병영식을 조리해서 제공하는 것입니다. 그러나 군대 자체가 당연하게도 조리할 수 있는 시간을 줄이면서 최소한의 예산으로 많은 효율을 내는 데 집중하기 때문에, [PAWN_possessive]는 동료 조리병들과 함께 늘 정성이 없는 퍼석퍼석한 까샤, 된장을 풀어서 국을 끓였지만 건더기가 보이지 않는 속된 말로 "똥국"이라는 악명높은 국, 그리고 "비린내가 엄청난 잔가시가 많은 뒤틀린 명태 튀김"을 만들면서 전우들에게 뒷담으로 야유나 욕을 먹는 게 일상이었습니다. 뭐 자신이 만든 [PAWN_possessive] 병영식도 자신이 먹으면서 한탄했습니다...... 하지만 군대는 다양한 군상들이 모이는 곳이라 어느 유능한 농업에 박식한 랫킨 공화국군 조리병 동료가 채소를 재배하고 가금류를 길러서 수확한 채소와 가금류 고기로 끔찍하게 맛없는 병영식을 개선하자고 제안했으며, [PAWN_pronoun]는 이 제안에 다른 조리병들과 함께 동참했으며 이후에 채소를 재배하며 가축을 기르는 법을 어느 정도 보조하는 일도 했습니다.</description>
+		<bodyTypeMale>Thin</bodyTypeMale>
+		<bodyTypeFemale>Thin</bodyTypeFemale>
+		<slot>Adulthood</slot>
+		<skillGains>
+            <Shooting>1</Shooting>
+			<Melee>1</Melee>
+            <Cooking>3</Cooking>
+			<Plants>2</Plants>
+			<Animals>2</Animals>
+		</skillGains>
+		<workDisables>
+			<li>ManualSkilled</li>
+		</workDisables>
+		<requiredWorkTags>Violent</requiredWorkTags>
+		<spawnCategories>
+			<li>RatkinEX_Republic_Military</li>
+		</spawnCategories>
+	</AlienRace.AlienBackstoryDef>
+
+	<!-- 공병 -->
+
+	<!-- 행정병 -->
+		
+	<!-- 정찰병 -->
+
+	<!-- 연안함 수병 -->
+
+	<!-- 대양함 수병 -->
+
+	<!-- 장비 정비병 -->
+
+	<!-- 보급장교 -->
+
+	<!-- 야전 지휘관 -->
+
+	<!-- 행정보급관 -->
+
+	<!-- 장교 -->
+
+	<!-- 특수병과 관련(내무군) -->
+	<!-- 내무군 -->
+
+	<!-- 특수병과 관련(스페츠말리쉬) -->
+
+	<!-- 특수병과 관련(스페츠크리사) -->
+
+	<!-- 특수병과 관련(저거너트) -->
+
+	<!-- 생산 및 제작 관련 -->
+	<!-- 부품 조립공 -->
+
+	<!-- 엔지니어 -->
+
+	<!-- 석유화학 제품 생산직-->
+
+	<!-- 농축산 관련 -->
+
+	<!-- 농부 -->
+
+	<!-- 기계화 농업 종사자 -->
+
+	<!-- 스마트팜 종사자 -->
+
+	<!-- 사교 관련 -->
+
+	<!-- 외교관 -->
+
+	<!-- 심리학자 -->
+
+	<!-- 트라우마 치료사 -->
+
+	<!-- 공무원 -->
+
+	<!-- 건설 관련 -->
+
+	<!-- 건축가-->
+
+	<!-- 건축 인부 -->
+
+	<!-- 건설업 현장 감독 -->
+
+	<!-- 의학 관련 -->
+	
+	<!-- 의사 -->
+
+	<!-- 간호사 -->
+
+</Defs>

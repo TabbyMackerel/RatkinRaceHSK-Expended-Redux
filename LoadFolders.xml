@@ -3,9 +3,10 @@
   <v1.6>
     <li>/</li>
     <li>1.6</li>
-    <li IfModActive="Ludeon.RimWorld.Anomaly">Anomaly</li>
+    <li>1.7</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Anomaly/1.6</li>
+    <li IfModActive="Ludeon.RimWorld.Anomaly">Anomaly/1.7</li>
     <li IfModActive="XxNelsonxX.Parabellum">addonsHSK/Parabellum/1.6</li>
   	<li IfModActive="arpomo6.hmc.project">addonsHSK/HMC/1.6</li>
-    <li IfModActive="ViTech.MedievalOverhaul">addonsHSK/HMCPI/1.6</li>
   </v1.6>
 </loadFolders>
